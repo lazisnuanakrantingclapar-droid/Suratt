@@ -1,0 +1,6 @@
+{
+  "name": "SIP LAZISNU Clapar - Android Studio",
+  "description": "Konversi tautan Sistem Informasi Persuratan LAZISNU Anak Ranting Clapar menjadi paket proyek Android siap build APK dan aplikasi web terpasang (PWA) dengan ikon khusus.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
